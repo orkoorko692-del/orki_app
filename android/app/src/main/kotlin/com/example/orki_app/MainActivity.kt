@@ -1,4 +1,4 @@
-package com.example.orki_app_new
+package com.example.orki_app
 
 import io.flutter.embedding.android.FlutterActivity
 
